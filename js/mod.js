@@ -1,10 +1,10 @@
 let modInfo = {
-	name: "The Dataminers Tree",
+	name: "The Oataminers Tree",
 	id: "dataminer",
 	author: "Seder3214",
 	pointsName: "miners",
 	modFiles: ["layers.js", "tree.js"],
-	endgame: new Decimal("1e388"),
+	endgame: new Decimal("1e387"),
 
 	discordName: "",
 	discordLink: "",
