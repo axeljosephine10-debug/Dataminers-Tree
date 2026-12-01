@@ -18,7 +18,7 @@ addNode("blank", {
 addNode("blank", {
 	row: 2,
     layerShown: "ghost",
-}, g
+}, 
 )
 
 
