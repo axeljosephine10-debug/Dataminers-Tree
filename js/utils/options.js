@@ -6,7 +6,7 @@ function getStartOptions() {
 	return {
 		autosave: true,
 		msDisplay: "always",
-		theme: "default",
+		themeu: "default",
 		hqTree: true,
 		offlineProd: true,
 		hideChallenges: false,
